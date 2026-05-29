@@ -1,6 +1,6 @@
 # Aerial Drone and Land Robot Collaboration in Maze Navigation
 
-🎥 **[Watch the System Demonstration Video]([https://drive.google.com/file/d/1I0Czvm4suE7p8kEJArUzpm1DQsjGn2l/view](https://drive.google.com/file/d/1I0Czvm4suE7-p8kEJArUzpm1DQsjGn2l/view?usp=sharing))**
+🎥 https://drive.google.com/file/d/1I0Czvm4suE7-p8kEJArUzpm1DQsjGn2l/view?usp=sharing
 
 ## Project Overview
 This project demonstrates an autonomous, multi-robot collaborative system designed to solve complex navigation tasks. By combining the overhead perspective of an aerial drone with the ground-level movement of a land robot (TurtleBot3), the system achieves highly efficient maze navigation.
